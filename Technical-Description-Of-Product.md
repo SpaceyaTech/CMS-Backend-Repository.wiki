@@ -15,6 +15,9 @@ Before rolling out the first edition of the CMS, the backend team should develop
 * Let Users React On Posts And Comments That They Find Useful 
 * Let Users Own A Domain Prefixed By Their Username e.g username.spaceyatech.com
 # High-Level Architecture Diagram
-
+On the high level, our application should be able to receive requests from client applications (user-facing applications like web browsers, mobile applications and third-party applications) and serve appropriate responses back to them.
 ![SpaceYaTech CMS Architecture](https://user-images.githubusercontent.com/67594454/201496749-ed4c6262-3403-4044-ad01-119a8dbd1ad5.png)
 
+# Core Application Models
+The following are the core Models in the application and their attributes. The models are represented using the ERD diagram below
+![SpaceYaTechERD](https://user-images.githubusercontent.com/67594454/201497679-6333b828-c54e-4af0-b749-1850c28a2b22.jpeg)
