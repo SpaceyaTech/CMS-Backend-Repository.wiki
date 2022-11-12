@@ -1,4 +1,3 @@
-# SpaceYaTech Organization Hierarchy.
 For ease of runnning the open-source project, the Open-Source CMS project has four departments: 
 ## 1. [Backend Department (UX-UI Design)](www.spaceyatech.com)
 The backend of the SpaceYaTech is led by [Hudson Obai](www.github.com/hudson-obai). For any questions regarding the backend development of the application or collaboration requests, you can mail Hudson on his private email address(hudson@spaceyatech.com). 
