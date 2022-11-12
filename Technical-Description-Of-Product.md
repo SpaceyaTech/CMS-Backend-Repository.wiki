@@ -19,5 +19,17 @@ On the high level, our application should be able to receive requests from clien
 ![SpaceYaTech CMS Architecture](https://user-images.githubusercontent.com/67594454/201496749-ed4c6262-3403-4044-ad01-119a8dbd1ad5.png)
 
 # Core Application Models
-The following are the core Models in the application and their attributes. The models are represented using the ERD diagram below
+The following are the core Models in the application and their attributes:
+1. User. 
+2. Account   
+3. Role    
+4. BlogPost.  
+5. BlogComment  
+6. Blog Reaction.  
+7. Blog Image
+8. Blog Category.  
+
+The models are represented using the ERD diagram below
 ![SpaceYaTechERD](https://user-images.githubusercontent.com/67594454/201497679-6333b828-c54e-4af0-b749-1850c28a2b22.jpeg)
+# Key Components And Services 
+## Authentication Service
