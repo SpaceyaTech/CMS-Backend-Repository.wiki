@@ -7,8 +7,14 @@ SpaceYaTech opted for a CMS as the debut open source project because of the tech
 Before rolling out the first edition of the CMS, the backend team should develop a system that at the bare minimum should: 
 * Let Users Create Multiple Accounts Using Their Email Addresses
 * Let Users Sign In Into Their Accounts Using Their Email Addresses and Third-Party Authentication Services
+* Let Users Customize Their Profiles/Accounts i.e Change Avatars and Bio-Data
 * Let Users Create And Persist Content Containing Different Media 
 * Users To Edit Previously Published Content To Add Updates
 * Let Users Delete Content They Don't Want To Appear On Their Accounts
 * Let Users Post Comments On Posts They Find Useful 
 * Let Users React On Posts And Comments That They Find Useful 
+* Let Users Own A Domain Prefixed By Their Username e.g username.spaceyatech.com
+# High-Level Architecture Diagram
+
+![SpaceYaTech CMS Architecture](https://user-images.githubusercontent.com/67594454/201496749-ed4c6262-3403-4044-ad01-119a8dbd1ad5.png)
+
