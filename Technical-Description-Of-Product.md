@@ -37,7 +37,7 @@ The authentication service makes sure that information is accessed only by users
 ### JWT Authentication
 The JSON Web Tokens (JWT) authentication involves the use of generated claims between a client and a server application to check the legitimacy of requests coming to our application. A client makes a request to the application's server's authorization server where their request is checked for legitimacy (system checks if user is who they claim to be and if they really have permission to access our application). If the Authorization Server authenticates the legitimacy of the request, it gives back an access token to the client which the client can use to access resources from our application. Here is a sample workflow of the JWT Authentication; 
 
-![Application Server](https://user-images.githubusercontent.com/67594454/201519051-e86f0d13-2f26-4771-8f03-bbac3b702baf.png)
+![Application Server](https://user-images.githubusercontent.com/67594454/201519051-e86f0d13-2f26-4771-8f03-bbac3b702baf.png).  
 The JWT authorization workflow is as follows:
 1.The end user logs in, the client application sends an authentication request to SpaceYaTech's API Gateway(Authorization Server) to obtain a JWT Access token.
 2.If the user or application credentials are valid, API Gateway generates the JSON token using a private key that was specified in the JWT configuration, and sends the generated token to the client.
