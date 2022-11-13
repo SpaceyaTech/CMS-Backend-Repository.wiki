@@ -45,3 +45,9 @@ If the user credentials are invalid, API Gateway returns a specific error respon
 3.Client sends the generated JSON token in the HTTP Authorization request header as a Bearer token to access the protected API (Protected Resources) in API Gateway.  
 4.API Gateway first identifies the application based on claims from the JWT, then validates the JWT using the public certificate of the issuer (the issuer can be API Gateway or a third-party issuer) and provides access to the protected resources.  
 If the validation fails, API Gateway returns a specific error response.  
+### Oauth2.0 Authentication Using 3rd Party Authorization Services.  
+To allow users to use existing accounts on 3rd party service providers such as Google, Facebook, Twitter, Github and Apple, an OATH2.0 service implementation is necessary.  
+Taking Google's example, here is an example workflow for a user who wants to sign in with their existing Google Accounts:  
+ 
+ 
+
