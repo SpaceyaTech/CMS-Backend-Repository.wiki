@@ -6,4 +6,4 @@ The Product Design department is headed by Tiffany Kisiero (Head of UX Design), 
 ## 3. [Front-end Department](www.spaceyatech.com)
 The Front-end department is headed by Ian McBool assisted by Clinton Wambugu. For any questions regarding Frontend Development, you can reach out to Ian on (ian@spaceyatech.com) or Clinton through on (clinton@spaceyatech.com). 
 ## 4. [Devops Department](www.spaceyatech.com)
-The Devops Department is led by Hillary Hard. For any questions regarding the Devops department, you can reach out to Hillary on (hillary@spaceyatech.com).
+The Devops Department is led by Hillary Kibet. For any questions regarding the Devops department, you can reach out to Hillary on (hillary@spaceyatech.com).
